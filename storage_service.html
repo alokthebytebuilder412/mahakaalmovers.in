@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Secure warehouse and storage services, short-term and long-term goods storage, inventory handling and logistics support by Shree Mahakaal Packers & Movers.">
+
+  <title>Warehouse &amp; Storage | Shree Mahakaal Packers &amp; Movers</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --blue: #1e3a8a;
+      --orange: #f97316;
+      --ink: #172235;
+      --muted: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--ink);
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: #111827;
+      transition: .2s;
+    }
+
+    .btn-primary:hover {
+      background: #ea690d;
+      transform: translateY(-1px);
+    }
+
+    .hero-overlay {
+      background: linear-gradient(
+        90deg,
+        rgba(7,20,39,.94) 0%,
+        rgba(7,20,39,.78) 48%,
+        rgba(7,20,39,.2) 100%
+      );
+    }
+
+    .soft-shadow {
+      box-shadow: 0 18px 55px rgba(15,23,42,.09);
+    }
+
+    .photo-card {
+      overflow: hidden;
+    }
+
+    .photo-card img {
+      transition: transform .55s ease;
+    }
+
+    .photo-card:hover img {
+      transform: scale(1.045);
+    }
+
+    .step-number {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: #fff1e8;
+      color: #ea690d;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+    }
+
+    input, select, textarea {
+      width: 100%;
+    }
+
+    /* Static right-middle WhatsApp button */
+    .whatsapp-right-middle {
+      position: fixed;
+      top: 50%;
+      right: 16px;
+      transform: translateY(-50%);
+      z-index: 50;
+    }
+
+    @media(max-width:767px) {
+      .hero-overlay {
+        background: linear-gradient(
+          90deg,
+          rgba(7,20,39,.92),
+          rgba(7,20,39,.65)
+        );
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-white">
+
+  <!-- HEADER (MATCHING REFERENCE PAGE) -->
+  <header class="site-header">
+    <nav class="navbar">
+
+      <a href="index.html" class="brand">
+        <img src="images/logo.jpg"
+             alt="Shree Mahakaal Packers and Movers Logo"
+             onerror="this.style.display='none'">
+
+        <div class="brand-text">
+          <span>SHREE MAHAKAAL</span>
+          <small>PACKERS &amp; MOVERS</small>
+        </div>
+      </a>
+
+      <button type="button"
+              class="mobile-menu-btn"
+              id="mobileMenuBtn"
+              aria-label="Open navigation menu"
+              aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="#why-us" class="nav-link">Why Us</a>
+        <a href="#contact" class="nav-link">Contact</a>
+
+        <!-- SERVICES DROPDOWN -->
+        <div class="nav-dropdown">
+          <button type="button"
+                  class="nav-link dropdown-toggle"
+                  id="servicesToggle"
+                  aria-expanded="false">
+            Services
+            <i data-lucide="chevron-down"></i>
+          </button>
+
+          <div class="dropdown-menu" id="servicesDropdown">
+
+            <a href="household-shifting.html">
+              <i data-lucide="house"></i>
+              <span>Household Shifting</span>
+            </a>
+
+            <a href="office_service.html">
+              <i data-lucide="building-2"></i>
+              <span>Office Relocation</span>
+            </a>
+
+            <a href="vehicle_service.html">
+              <i data-lucide="car-front"></i>
+              <span>Vehicle Transportation</span>
+            </a>
+
+            <a href="storage_service.html">
+              <i data-lucide="warehouse"></i>
+              <span>Warehouse &amp; Storage</span>
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-[570px] flex items-center bg-[#0b1f3a] overflow-hidden">
+
+      <img
+        src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=85"
+        alt="Spacious warehouse racks and organised storage facility"
+        class="absolute inset-0 w-full h-full object-cover object-center"
+      >
+
+      <div class="hero-overlay absolute inset-0"></div>
+
+
+      <div class="relative max-w-7xl mx-auto w-full px-5 py-20 grid lg:grid-cols-2 gap-10 items-center">
+
+        <div class="max-w-2xl text-white">
+
+          <div class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold tracking-wide text-orange-200 mb-6">
+
+            <i data-lucide="warehouse" class="w-4 h-4"></i>
+
+            WAREHOUSE &amp; STORAGE SOLUTIONS
+
+          </div>
+
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.08] tracking-tight">
+
+            Store your goods.<br>
+
+            <span class="text-orange-400">
+              Keep everything organised.
+            </span>
+
+          </h1>
+
+
+          <p class="mt-6 text-slate-200 text-base sm:text-lg leading-8 max-w-xl">
+
+            From household belongings and business cartons to seasonal stock and commercial inventory, we help arrange practical storage with structured handling and coordination.
+
+          </p>
+
+
+          <div class="mt-8 flex flex-wrap gap-3">
+
+            <a href="#get-quote"
+               class="btn-primary inline-flex items-center gap-2 rounded-lg px-6 py-3.5 font-extrabold text-sm">
+
+              Plan your storage space
+
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+
+            </a>
+
+
+            <a href="#storage-services"
+               class="inline-flex items-center gap-2 rounded-lg border border-white/40 px-6 py-3.5 text-sm font-bold text-white hover:bg-white/10">
+
+              Explore storage options
+
+            </a>
+
+          </div>
+
+
+          <div class="mt-10 flex flex-wrap gap-x-7 gap-y-3 text-sm text-slate-200">
+
+            <span class="inline-flex items-center gap-2">
+              <i data-lucide="package" class="w-4 h-4 text-orange-400"></i>
+              Carton &amp; goods storage
+            </span>
+
+            <span class="inline-flex items-center gap-2">
+              <i data-lucide="calendar-clock" class="w-4 h-4 text-orange-400"></i>
+              Flexible durations
+            </span>
+
+            <span class="inline-flex items-center gap-2">
+              <i data-lucide="boxes" class="w-4 h-4 text-orange-400"></i>
+              Inventory organisation
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div class="hidden lg:flex justify-end">
+
+          <div class="bg-white rounded-2xl p-6 max-w-[330px] soft-shadow">
+
+            <span class="text-xs font-extrabold tracking-[.16em] text-orange-600">
+              STORAGE &amp; WAREHOUSING
+            </span>
+
+            <h2 class="mt-3 text-2xl font-extrabold text-[#0b1f3a]">
+              Need storage space?
+            </h2>
+
+            <p class="mt-2 text-sm leading-6 text-slate-500">
+              Share what you plan to store, estimated duration and timeline. We can help you plan the storage arrangement.
+            </p>
+
+            <a href="#get-quote"
+               class="mt-5 flex items-center justify-between rounded-lg bg-[#0b1f3a] text-white px-4 py-3 text-sm font-bold">
+
+              Request a callback
+
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="py-16 sm:py-20">
+
+      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12 items-center">
+
+        <div class="photo-card relative rounded-2xl h-[330px] sm:h-[430px]">
+
+          <img
+            src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=85"
+            alt="Organised storage aisles and palletised inventory"
+            class="w-full h-full object-cover"
+          >
+
+          <div class="absolute bottom-5 left-5 bg-white/95 rounded-xl px-4 py-3">
+
+            <p class="text-xs text-slate-500">
+              Structured space planning
+            </p>
+
+            <p class="font-extrabold text-[#0b1f3a]">
+              Tidy &amp; accessible storage
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div>
+
+          <p class="text-xs font-extrabold tracking-[.18em] text-orange-600">
+            WAREHOUSE &amp; STORAGE
+          </p>
+
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0b1f3a]">
+
+            Storage arranged around your timeline and space needs.
+
+          </h2>
+
+
+          <p class="mt-5 text-slate-600 leading-8">
+
+            Whether you are between home leases, renovating a workspace, holding commercial stock or reorganising office records, having a dedicated place for your items makes transitions much smoother.
+
+          </p>
+
+
+          <p class="mt-3 text-slate-600 leading-8">
+
+            Shree Mahakaal Packers &amp; Movers helps coordinate warehouse and storage options for households and businesses needing short-term or longer-term space.
+
+          </p>
+
+
+          <a href="#get-quote"
+             class="inline-flex items-center gap-2 mt-6 text-sm font-extrabold text-orange-600 hover:text-orange-700">
+
+            Discuss your storage needs
+
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+    <section id="storage-services" class="py-16 sm:py-20 bg-slate-50">
+
+      <div class="max-w-7xl mx-auto px-5">
+
+        <div class="max-w-2xl mb-10">
+
+          <p class="text-xs font-extrabold tracking-[.18em] text-orange-600">
+            OUR WAREHOUSE &amp; STORAGE SERVICES
+          </p>
+
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-[#0b1f3a]">
+
+            Practical storage options for different needs.
+
+          </h2>
+
+          <p class="mt-4 text-slate-600 leading-7">
+
+            Storage support for personal belongings, packed cartons, business stock and scheduled dispatch.
+
+          </p>
+
+        </div>
+
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+
+          <!-- SERVICE 1 -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 soft-shadow">
+
+            <div class="photo-card h-44">
+
+              <img
+                class="w-full h-full object-cover"
+                src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=85"
+                alt="Short-term and long-term warehouse storage"
+              >
+
+            </div>
+
+            <div class="p-6">
+
+              <div class="w-10 h-10 rounded-xl bg-orange-50 text-orange-600 grid place-items-center">
+                <i data-lucide="warehouse" class="w-5 h-5"></i>
+              </div>
+
+              <h3 class="mt-4 font-extrabold text-lg text-[#0b1f3a]">
+                Short &amp; long-term storage
+              </h3>
+
+              <p class="mt-2 text-sm text-slate-500 leading-6">
+                Flexible storage durations tailored to transitions, travel or extended schedules.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <!-- SERVICE 2 -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 soft-shadow">
+
+            <div class="photo-card h-44">
+
+              <img
+                class="w-full h-full object-cover"
+                src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=85"
+                alt="Household items and furniture storage"
+              >
+
+            </div>
+
+            <div class="p-6">
+
+              <div class="w-10 h-10 rounded-xl bg-orange-50 text-orange-600 grid place-items-center">
+                <i data-lucide="house" class="w-5 h-5"></i>
+              </div>
+
+              <h3 class="mt-4 font-extrabold text-lg text-[#0b1f3a]">
+                Household goods storage
+              </h3>
+
+              <p class="mt-2 text-sm text-slate-500 leading-6">
+                Storage support for packed cartons, furniture and home items between moves.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <!-- SERVICE 3 -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 soft-shadow">
+
+            <div class="photo-card h-44">
+
+              <img
+                class="w-full h-full object-cover"
+                src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=85"
+                alt="Commercial stock and inventory racks"
+              >
+
+            </div>
+
+            <div class="p-6">
+
+              <div class="w-10 h-10 rounded-xl bg-orange-50 text-orange-600 grid place-items-center">
+                <i data-lucide="boxes" class="w-5 h-5"></i>
+              </div>
+
+              <h3 class="mt-4 font-extrabold text-lg text-[#0b1f3a]">
+                Commercial &amp; stock storage
+              </h3>
+
+              <p class="mt-2 text-sm text-slate-500 leading-6">
+                Space arrangements for business cartons, display items, equipment and inventory.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <!-- SERVICE 4 -->
+          <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 soft-shadow">
+
+            <div class="photo-card h-44">
+
+              <img
+                class="w-full h-full object-cover"
+                src="https://images.unsplash.com/photo-1565891741441-64926e441838?auto=format&fit=crop&w=800&q=85"
+                alt="Packed boxes ready for dispatch or storage"
+              >
+
+            </div>
+
+            <div class="p-6">
+
+              <div class="w-10 h-10 rounded-xl bg-orange-50 text-orange-600 grid place-items-center">
+                <i data-lucide="package-check" class="w-5 h-5"></i>
+              </div>
+
+              <h3 class="mt-4 font-extrabold text-lg text-[#0b1f3a]">
+                Packing &amp; dispatch support
+              </h3>
+
+              <p class="mt-2 text-sm text-slate-500 leading-6">
+                Coordinated packing, intake and onward delivery when you need your items moved.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ADDITIONAL SERVICES / USE CASES -->
+    <section class="py-16 sm:py-20">
+
+      <div class="max-w-7xl mx-auto px-5">
+
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+          <div>
+
+            <p class="text-xs font-extrabold tracking-[.18em] text-orange-600">
+              STORAGE USE CASES
+            </p>
+
+            <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-[#0b1f3a]">
+              Supporting different personal and business situations.
+            </h2>
+
+            <p class="mt-5 text-slate-600 leading-8">
+              Every storage requirement looks a little different. We discuss what items are involved, how they are packed and when you may need them next so we can plan accordingly.
+            </p>
+
+
+            <div class="mt-7 space-y-5">
+
+
+              <div class="flex gap-4">
+
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-orange-50 text-orange-600 grid place-items-center">
+                  <i data-lucide="home" class="w-5 h-5"></i>
+                </div>
+
+                <div>
+                  <h3 class="font-extrabold text-[#0b1f3a]">
+                    Home renovations &amp; lease gaps
+                  </h3>
+
+                  <p class="text-sm text-slate-500 mt-1">
+                    Keep household goods and furniture out of the way during repairs or move dates.
+                  </p>
+                </div>
+
+              </div>
+
+
+              <div class="flex gap-4">
+
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-orange-50 text-orange-600 grid place-items-center">
+                  <i data-lucide="briefcase-business" class="w-5 h-5"></i>
+                </div>
+
+                <div>
+                  <h3 class="font-extrabold text-[#0b1f3a]">
+                    Office &amp; commercial transitions
+                  </h3>
+
+                  <p class="text-sm text-slate-500 mt-1">
+                    Store extra furniture, fixtures and business assets while restructuring spaces.
+                  </p>
+                </div>
+
+              </div>
+
+
+              <div class="flex gap-4">
+
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-orange-50 text-orange-600 grid place-items-center">
+                  <i data-lucide="archive" class="w-5 h-5"></i>
+                </div>
+
+                <div>
+                  <h3 class="font-extrabold text-[#0b1f3a]">
+                    Records, files &amp; cartons
+                  </h3>
+
+                  <p class="text-sm text-slate-500 mt-1">
+                    Organised storage for labelled cartons, archived files and non-daily materials.
+                  </p>
+                </div>
+
+              </div>
+
+
+              <div class="flex gap-4">
+
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-orange-50 text-orange-600 grid place-items-center">
+                  <i data-lucide="truck" class="w-5 h-5"></i>
+                </div>
+
+                <div>
+                  <h3 class="font-extrabold text-[#0b1f3a]">
+                    Staged relocation &amp; dispatch
+                  </h3>
+
+                  <p class="text-sm text-slate-500 mt-1">
+                    Hold goods temporarily before onward transport to a new city or destination.
+                  </p>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="photo-card rounded-2xl h-[350px] sm:h-[490px]">
+
+            <img
+              src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=85"
+              alt="Clean organised storage facility"
+              class="w-full h-full object-cover"
+            >
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROCESS -->
+    <section id="our-process" class="py-16 sm:py-20 bg-slate-50">
+
+      <div class="max-w-7xl mx-auto px-5">
+
+        <div class="text-center max-w-2xl mx-auto mb-12">
+
+          <p class="text-xs font-extrabold tracking-[.18em] text-orange-600">
+            OUR STORAGE PROCESS
+          </p>
+
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-[#0b1f3a]">
+            A clear process for storing and retrieving goods.
+          </h2>
+
+          <p class="mt-4 text-slate-600 leading-7">
+            A structured plan helps keep item lists, storage space and retrieval timing clear from day one.
+          </p>
+
+        </div>
+
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+
+          <div>
+
+            <div class="step-number">01</div>
+
+            <h3 class="mt-5 font-extrabold text-lg text-[#0b1f3a]">
+              Space &amp; item discussion
+            </h3>
+
+            <p class="mt-2 text-sm text-slate-500 leading-6">
+              Share the items to be stored, approximate volume and expected storage duration.
+            </p>
+
+          </div>
+
+
+          <div>
+
+            <div class="step-number">02</div>
+
+            <h3 class="mt-5 font-extrabold text-lg text-[#0b1f3a]">
+              Arrangement &amp; quotation
+            </h3>
+
+            <p class="mt-2 text-sm text-slate-500 leading-6">
+              Confirm storage scope, packing or pickup needs, schedule and quotation.
+            </p>
+
+          </div>
+
+
+          <div>
+
+            <div class="step-number">03</div>
+
+            <h3 class="mt-5 font-extrabold text-lg text-[#0b1f3a]">
+              Intake &amp; organised placement
+            </h3>
+
+            <p class="mt-2 text-sm text-slate-500 leading-6">
+              Receive, label and place packed goods in designated storage space as planned.
+            </p>
+
+          </div>
+
+
+          <div>
+
+            <div class="step-number">04</div>
+
+            <h3 class="mt-5 font-extrabold text-lg text-[#0b1f3a]">
+              Scheduled release &amp; delivery
+            </h3>
+
+            <p class="mt-2 text-sm text-slate-500 leading-6">
+              Coordinate pickup or delivery of your stored items when you are ready.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section id="why-us" class="py-16 sm:py-20 bg-[#0b1f3a] text-white">
+
+      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12 items-center">
+
+        <div>
+
+          <p class="text-xs font-extrabold tracking-[.18em] text-orange-400">
+            WHY SHREE MAHAKAAL
+          </p>
+
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold leading-tight">
+            Dependable coordination for your stored goods.
+          </h2>
+
+          <p class="mt-5 text-slate-300 leading-8">
+            Storing personal or business items works best when expectations are clear from the start. We focus on organised handling, transparent terms and practical scheduling around your move.
+          </p>
+
+
+          <div class="mt-8 grid sm:grid-cols-2 gap-5">
+
+
+            <div class="flex gap-3">
+
+              <i data-lucide="clipboard-check" class="w-5 h-5 text-orange-400 shrink-0 mt-1"></i>
+
+              <div>
+                <h3 class="font-bold">Clear scope &amp; terms</h3>
+                <p class="text-sm text-slate-400 mt-1">
+                  Agree on duration, space and details upfront.
+                </p>
+              </div>
+
+            </div>
+
+
+            <div class="flex gap-3">
+
+              <i data-lucide="package-check" class="w-5 h-5 text-orange-400 shrink-0 mt-1"></i>
+
+              <div>
+                <h3 class="font-bold">Organised handling</h3>
+                <p class="text-sm text-slate-400 mt-1">
+                  Structured placement of cartons and goods.
+                </p>
+              </div>
+
+            </div>
+
+
+            <div class="flex gap-3">
+
+              <i data-lucide="messages-square" class="w-5 h-5 text-orange-400 shrink-0 mt-1"></i>
+
+              <div>
+                <h3 class="font-bold">Easy coordination</h3>
+                <p class="text-sm text-slate-400 mt-1">
+                  Direct communication for updates or release dates.
+                </p>
+              </div>
+
+            </div>
+
+
+            <div class="flex gap-3">
+
+              <i data-lucide="truck" class="w-5 h-5 text-orange-400 shrink-0 mt-1"></i>
+
+              <div>
+                <h3 class="font-bold">Move &amp; storage link</h3>
+                <p class="text-sm text-slate-400 mt-1">
+                  Connect storage smoothly with pickup or shifting.
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="photo-card rounded-2xl h-[340px] sm:h-[430px]">
+
+          <img
+            src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=85"
+            alt="Warehouse shelving and storage arrangement"
+            class="w-full h-full object-cover"
+          >
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CTA -->
+    <section class="py-14 bg-orange-50">
+
+      <div class="max-w-5xl mx-auto px-5 text-center">
+
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0b1f3a]">
+          Need a place to store your items?
+        </h2>
+
+        <p class="mt-4 text-slate-600 leading-7 max-w-2xl mx-auto">
+          Let's discuss what you need to store, for how long and when you want to start.
+        </p>
+
+        <a href="#get-quote"
+           class="btn-primary inline-flex items-center gap-2 mt-7 rounded-lg px-7 py-4 font-extrabold text-sm">
+
+          Get your storage quote
+
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT / ENQUIRY FORM -->
+    <section id="get-quote" class="py-16 sm:py-20 bg-slate-50">
+
+      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12 items-center">
+
+
+        <div>
+
+          <p class="text-xs font-extrabold tracking-[.18em] text-orange-600">
+            REQUEST A STORAGE QUOTE
+          </p>
+
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-[#0b1f3a]">
+            Let's discuss your storage requirements.
+          </h2>
+
+          <p class="mt-4 text-slate-600 leading-7">
+            Share your storage details and preferred timeline. Our team can get in touch to discuss the next steps.
+          </p>
+
+
+          <div class="mt-7 space-y-4">
+
+
+            <a href="tel:+919876543210"
+               class="flex items-center gap-3 text-sm font-semibold text-slate-700">
+
+              <span class="w-10 h-10 rounded-full bg-white grid place-items-center text-orange-600">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+              </span>
+
+              +91 98765 43210
+
+            </a>
+
+
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alok235212@gmail.com"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="flex items-center gap-3 text-sm font-semibold text-slate-700">
+
+              <span class="w-10 h-10 rounded-full bg-white grid place-items-center text-orange-600">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+              </span>
+
+              alok235212@gmail.com
+
+            </a>
+
+
+            <a href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Hello%20Shree%20Mahakaal%20Packers%20%26%20Movers%2C%20I%20would%20like%20a%20warehouse%20and%20storage%20quote."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="flex items-center gap-3 text-sm font-semibold text-emerald-700 hover:text-emerald-800">
+
+              <span class="w-10 h-10 rounded-full bg-white grid place-items-center text-emerald-600">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+              </span>
+
+              Chat on WhatsApp (Placeholder)
+
+            </a>
+
+
+            <div class="flex items-center gap-3 text-sm font-semibold text-slate-700">
+
+              <span class="w-10 h-10 rounded-full bg-white grid place-items-center text-orange-600">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </span>
+
+              Greater Noida, Uttar Pradesh, India
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <form
+          id="storageEnquiryForm"
+          class="bg-white rounded-2xl p-6 sm:p-8 soft-shadow border border-slate-100"
+          onsubmit="event.preventDefault(); openGmailInquiry(this, 'Warehouse & storage enquiry');"
+        >
+
+
+          <h3 class="text-xl font-extrabold text-[#0b1f3a]">
+            Request a callback
+          </h3>
+
+          <p class="text-sm text-slate-500 mt-1 mb-6">
+            Enter your storage requirements.
+          </p>
+
+
+          <div class="grid sm:grid-cols-2 gap-4">
+
+
+            <label class="text-xs font-bold text-slate-600">
+              Contact person
+
+              <input
+                required
+                name="name"
+                type="text"
+                placeholder="Your full name"
+                class="mt-2 rounded-lg border border-slate-200 px-3 py-3 text-sm font-normal outline-none focus:border-orange-400"
+              >
+
+            </label>
+
+
+            <label class="text-xs font-bold text-slate-600">
+              Company / household
+
+              <input
+                name="organization"
+                type="text"
+                placeholder="Business name or household"
+                class="mt-2 rounded-lg border border-slate-200 px-3 py-3 text-sm font-normal outline-none focus:border-orange-400"
+              >
+
+            </label>
+
+
+            <label class="text-xs font-bold text-slate-600">
+              Mobile number
+
+              <input
+                required
+                name="phone"
+                type="tel"
+                pattern="[0-9+() -]{8,}"
+                placeholder="Contact number"
+                class="mt-2 rounded-lg border border-slate-200 px-3 py-3 text-sm font-normal outline-none focus:border-orange-400"
+              >
+
+            </label>
+
+
+            <label class="text-xs font-bold text-slate-600">
+              Storage duration
+
+              <select
+                name="duration"
+                class="mt-2 rounded-lg border border-slate-200 px-3 py-3 text-sm font-normal outline-none focus:border-orange-400"
+              >
+
+                <option>Short-term (few weeks)</option>
+                <option>1 to 3 months</option>
+                <option>3 to 6 months</option>
+                <option>Long-term (6+ months)</option>
+                <option>Not sure yet</option>
+
+              </select>
+
+            </label>
+
+
+            <label class="text-xs font-bold text-slate-600">
+              Pickup / current location
+
+              <input
+                required
+                name="from"
+                type="text"
+                placeholder="Where items are located"
+                class="mt-2 rounded-lg border border-slate-200 px-3 py-3 text-sm font-normal outline-none focus:border-orange-400"
+              >
+
+            </label>
+
+
+            <label class="text-xs font-bold text-slate-600">
+              Preferred storage area / city
+
+              <input
+                required
+                name="to"
+                type="text"
+                placeholder="Preferred location or city"
+                class="mt-2 rounded-lg border border-slate-200 px-3 py-3 text-sm font-normal outline-none focus:border-orange-400"
+              >
+
+            </label>
+
+
+            <label class="text-xs font-bold text-slate-600 sm:col-span-2">
+              Preferred start date
+
+              <input
+                name="date"
+                type="date"
+                class="mt-2 rounded-lg border border-slate-200 px-3 py-3 text-sm font-normal outline-none focus:border-orange-400"
+              >
+
+            </label>
+
+
+            <label class="text-xs font-bold text-slate-600 sm:col-span-2">
+              Items &amp; storage requirements
+
+              <textarea
+                name="requirements"
+                rows="3"
+                placeholder="Household items, furniture, cartons, commercial stock, packing or pickup needs, etc."
+                class="mt-2 rounded-lg border border-slate-200 px-3 py-3 text-sm font-normal outline-none focus:border-orange-400"
+              ></textarea>
+
+            </label>
+
+
+          </div>
+
+
+          <button
+            type="submit"
+            class="btn-primary mt-6 w-full rounded-lg py-3.5 text-sm font-extrabold"
+          >
+            Send enquiry →
+          </button>
+
+
+          <p class="mt-3 text-[11px] text-slate-400">
+            Submitting opens Gmail compose for alok235212@gmail.com.
+          </p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER (MATCHING REFERENCE PAGE) -->
+  <footer id="contact" class="site-footer">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="index.html" class="brand footer-logo">
+          <img src="images/logo.jpg"
+               alt="Shree Mahakaal Logo"
+               onerror="this.style.display='none'">
+          <div class="brand-text">
+            <span>SHREE MAHAKAAL</span>
+            <small>PACKERS &amp; MOVERS</small>
+          </div>
+        </a>
+
+        <p>
+          Relocation, storage and transportation solutions for
+          households, offices and vehicles.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="#storage-services">Services</a>
+        <a href="#why-us">Why Choose Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h3>Our Services</h3>
+        <a href="household-shifting.html">Household Shifting</a>
+        <a href="office_service.html">Office Relocation</a>
+        <a href="vehicle_service.html">Vehicle Transportation</a>
+        <a href="warehouse-storage.html">Warehouse &amp; Storage</a>
+      </div>
+
+      <div>
+        <h3>Contact Information</h3>
+        <p><i data-lucide="map-pin"></i> Greater Noida, Uttar Pradesh</p>
+        <p><i data-lucide="phone"></i> +91 98765 43210</p>
+        <p>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alok235212@gmail.com"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="inline-flex items-center gap-2">
+            <i data-lucide="mail"></i> alok235212@gmail.com
+          </a>
+        </p>
+        <p>
+          <a href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Hello%20Shree%20Mahakaal%20Packers%20%26%20Movers%2C%20I%20have%20an%20enquiry."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="inline-flex items-center gap-2">
+            <i data-lucide="message-circle"></i> WhatsApp (Placeholder)
+          </a>
+        </p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Shree Mahakaal Packers &amp; Movers. All rights reserved.
+    </div>
+
+  </footer>
+
+
+  <!-- STATIC RIGHT-MIDDLE WHATSAPP BUTTON -->
+  <a
+    href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Hello%20Shree%20Mahakaal%20Packers%20%26%20Movers%2C%20I%20would%20like%20to%20discuss%20warehouse%20and%20storage."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+    class="whatsapp-right-middle inline-flex items-center gap-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 text-xs font-extrabold shadow-xl"
+  >
+    <i data-lucide="message-circle" class="w-4 h-4"></i>
+    <span>WhatsApp</span>
+  </a>
+
+
+  <!-- SCRIPTS -->
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      lucide.createIcons();
+
+      const menuBtn = document.getElementById("mobileMenuBtn");
+      const navMenu = document.getElementById("navMenu");
+      const servicesToggle = document.getElementById("servicesToggle");
+      const servicesDropdown = document.getElementById("servicesDropdown");
+
+      if (menuBtn && navMenu) {
+        menuBtn.addEventListener("click", () => {
+          const isOpen = navMenu.classList.toggle("active");
+          menuBtn.setAttribute("aria-expanded", isOpen);
+          menuBtn.innerHTML = isOpen
+            ? '<i data-lucide="x"></i>'
+            : '<i data-lucide="menu"></i>';
+          lucide.createIcons();
+        });
+      }
+
+      if (servicesToggle && servicesDropdown) {
+        servicesToggle.addEventListener("click", (event) => {
+          event.stopPropagation();
+          const isOpen = servicesDropdown.classList.toggle("show");
+          servicesToggle.setAttribute("aria-expanded", isOpen);
+        });
+
+        document.addEventListener("click", (event) => {
+          if (!event.target.closest(".nav-dropdown")) {
+            servicesDropdown.classList.remove("show");
+            servicesToggle.setAttribute("aria-expanded", "false");
+          }
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>

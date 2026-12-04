@@ -1,0 +1,767 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shree Mahakaal | Chat Assistant</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<style>
+:root {
+    --navy: #0b1f3a;
+    --orange: #f97316;
+    --orange-light: #fff7ed;
+    --background: #f8fafc;
+    --white: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e9edf2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.chat-container {
+    width: 100%;
+    max-width: 440px;
+    height: 100vh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+    border-left: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+}
+
+/* HEADER */
+
+.chat-header {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 20px;
+    background: white;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand-icon {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    background: var(--orange-light);
+    border-radius: 12px;
+    color: var(--orange);
+}
+
+.brand-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+.header-info {
+    flex: 1;
+}
+
+.header-info h2 {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--navy);
+}
+
+.header-info p {
+    margin-top: 5px;
+    font-size: 10px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    background: #22c55e;
+    border-radius: 50%;
+}
+
+.header-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--orange);
+}
+
+/* QUICK QUESTIONS */
+
+.faq-section {
+    padding: 17px 18px 14px;
+    background: white;
+    border-bottom: 1px solid var(--border);
+}
+
+.faq-heading {
+    margin-bottom: 11px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--muted);
+    text-transform: uppercase;
+}
+
+.faq-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.faq-chip {
+    padding: 8px 11px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: white;
+    color: #475569;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.faq-chip:hover {
+    border-color: #fdba74;
+    background: var(--orange-light);
+    color: #c2410c;
+}
+
+/* CHAT AREA */
+
+.chat-box {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    background: #fafbfc;
+    scroll-behavior: smooth;
+}
+
+.welcome-card {
+    margin: 8px 0 12px;
+    padding: 20px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.welcome-card .welcome-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: var(--orange-light);
+    border-radius: 10px;
+    color: var(--orange);
+    margin-bottom: 13px;
+}
+
+.welcome-card h3 {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--navy);
+}
+
+.welcome-card p {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.message {
+    display: flex;
+    max-width: 88%;
+    animation: appear .2s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.message-content {
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 11px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    align-self: flex-start;
+}
+
+.bot-message .message-content {
+    background: white;
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-top-left-radius: 3px;
+}
+
+.user-message {
+    align-self: flex-end;
+}
+
+.user-message .message-content {
+    background: var(--navy);
+    color: white;
+    border-top-right-radius: 3px;
+}
+
+.message-content b {
+    color: var(--navy);
+}
+
+.user-message .message-content b {
+    color: white;
+}
+
+/* TYPING */
+
+.typing-indicator {
+    display: none;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 15px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    width: fit-content;
+    margin: 0 18px 10px;
+}
+
+.typing-dot {
+    width: 6px;
+    height: 6px;
+    background: #94a3b8;
+    border-radius: 50%;
+    animation: typing 1s infinite;
+}
+
+.typing-dot:nth-child(2) { animation-delay: .15s; }
+.typing-dot:nth-child(3) { animation-delay: .3s; }
+
+@keyframes typing {
+    0%, 60%, 100% { transform: translateY(0); }
+    30% { transform: translateY(-4px); }
+}
+
+/* INPUT */
+
+.chat-footer {
+    padding: 13px 16px 15px;
+    background: white;
+    border-top: 1px solid var(--border);
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 6px 5px 14px;
+    border: 1px solid #dfe5ec;
+    border-radius: 10px;
+    background: white;
+    transition: .2s ease;
+}
+
+.input-wrapper:focus-within {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 3px rgba(249,115,22,.08);
+}
+
+#user-input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 11px;
+    color: var(--text);
+    padding: 9px 0;
+}
+
+#user-input::placeholder {
+    color: #94a3b8;
+}
+
+#send-btn {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border: none;
+    border-radius: 8px;
+    background: var(--orange);
+    color: white;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+#send-btn:hover {
+    background: #ea580c;
+}
+
+#send-btn svg {
+    width: 17px;
+    height: 17px;
+}
+
+.footer-note {
+    text-align: center;
+    margin-top: 9px;
+    color: #94a3b8;
+    font-size: 9px;
+}
+
+/* SCROLLBAR */
+
+.chat-box::-webkit-scrollbar {
+    width: 4px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+    background: #dbe2ea;
+    border-radius: 10px;
+}
+
+@media (max-width: 440px) {
+    .chat-container {
+        border: none;
+    }
+
+    .chat-header {
+        min-height: 70px;
+    }
+
+    .faq-section {
+        padding: 13px;
+    }
+
+    .chat-box {
+        padding: 17px 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <!-- HEADER -->
+    <header class="chat-header">
+
+        <div class="brand-icon">
+            <i data-lucide="truck"></i>
+        </div>
+
+        <div class="header-info">
+            <h2>Shree Mahakaal Assistant</h2>
+            <p><span class="status-dot"></span> Here to help with your move</p>
+        </div>
+
+        <span class="header-label">SUPPORT</span>
+
+    </header>
+
+
+    <!-- QUICK QUESTIONS -->
+    <section class="faq-section">
+
+        <div class="faq-heading">How can we help you?</div>
+
+        <div class="faq-chips">
+
+            <button class="faq-chip" onclick="sendQuickQuery('How to get a quote?')">
+                Get a Quote
+            </button>
+
+            <button class="faq-chip" onclick="sendQuickQuery('How to track my shipment?')">
+                Track Shipment
+            </button>
+
+            <button class="faq-chip" onclick="sendQuickQuery('What are the shifting charges?')">
+                Moving Charges
+            </button>
+
+            <button class="faq-chip" onclick="sendQuickQuery('Do you provide transit insurance?')">
+                Insurance
+            </button>
+
+            <button class="faq-chip" onclick="sendQuickQuery('Do you transport cars and bikes?')">
+                Vehicle Transport
+            </button>
+
+            <button class="faq-chip" onclick="sendQuickQuery('Do you provide storage?')">
+                Storage
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- MESSAGES -->
+    <main class="chat-box" id="chat-box">
+
+        <div class="welcome-card" id="welcome-card">
+            <div class="welcome-icon">
+                <i data-lucide="message-circle"></i>
+            </div>
+
+            <h3>Welcome to Shree Mahakaal!</h3>
+
+            <p>
+                Hello! I'm your virtual moving assistant.
+                I can help you with household shifting, office relocation,
+                vehicle transportation and moving enquiries.
+                What would you like to know?
+            </p>
+        </div>
+
+    </main>
+
+
+    <!-- TYPING INDICATOR -->
+    <div class="typing-indicator" id="typing-indicator">
+        <span class="typing-dot"></span>
+        <span class="typing-dot"></span>
+        <span class="typing-dot"></span>
+    </div>
+
+
+    <!-- INPUT -->
+    <footer class="chat-footer">
+
+        <div class="input-wrapper">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Type your message here..."
+                autocomplete="off"
+                aria-label="Type your message">
+
+            <button id="send-btn" aria-label="Send message">
+                <i data-lucide="send"></i>
+            </button>
+
+        </div>
+
+        <p class="footer-note">
+            Shree Mahakaal Packers & Movers · Moving made simpler
+        </p>
+
+    </footer>
+
+</div>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    lucide.createIcons();
+
+    const chatBox = document.getElementById("chat-box");
+    const userInput = document.getElementById("user-input");
+    const sendBtn = document.getElementById("send-btn");
+    const typingIndicator = document.getElementById("typing-indicator");
+    const welcomeCard = document.getElementById("welcome-card");
+
+    function addMessage(content, sender) {
+
+        if (welcomeCard) {
+            welcomeCard.style.display = "none";
+        }
+
+        const wrapper = document.createElement("div");
+        wrapper.className = `message ${sender}-message`;
+
+        const messageContent = document.createElement("div");
+        messageContent.className = "message-content";
+
+        // Bot responses may contain formatted HTML.
+        // User messages are always inserted as plain text.
+        if (sender === "bot") {
+            messageContent.innerHTML = content;
+        } else {
+            messageContent.textContent = content;
+        }
+
+        wrapper.appendChild(messageContent);
+        chatBox.appendChild(wrapper);
+
+        chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function showTyping(show) {
+        typingIndicator.style.display = show ? "flex" : "none";
+        chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function handleInput(query = null) {
+
+        const message = (query || userInput.value).trim();
+
+        if (!message) return;
+
+        addMessage(message, "user");
+
+        if (!query) userInput.value = "";
+
+        showTyping(true);
+
+        setTimeout(() => {
+
+            const response = getAIResponse(message);
+
+            showTyping(false);
+            addMessage(response, "bot");
+
+        }, 650);
+    }
+
+    window.sendQuickQuery = (query) => {
+        handleInput(query);
+    };
+
+
+    // FAQ RESPONSE LOGIC
+
+    function getAIResponse(input) {
+
+        const msg = input.toLowerCase();
+
+        // QUOTES
+
+        if (
+            msg.includes("quote") ||
+            msg.includes("book") ||
+            msg.includes("estimate") ||
+            msg.includes("reserve")
+        ) {
+            return `
+                <b>Get a Moving Quote</b><br><br>
+                To help prepare an estimate, please share:<br>
+                • Pickup and destination locations<br>
+                • Type of service required<br>
+                • Household size or vehicle details<br>
+                • Preferred moving date<br><br>
+                You can also contact our team directly for assistance.
+            `;
+        }
+
+        // TRACKING
+
+        if (
+            msg.includes("track") ||
+            msg.includes("status") ||
+            msg.includes("where is my") ||
+            msg.includes("lr number")
+        ) {
+            return `
+                <b>Shipment Enquiry</b><br><br>
+                If your booking has a consignment or LR number,
+                please keep it ready when contacting our team.<br><br>
+                Our team can help confirm the available shipment
+                status and delivery information.
+            `;
+        }
+
+        // CHARGES
+
+        if (
+            msg.includes("charge") ||
+            msg.includes("cost") ||
+            msg.includes("price") ||
+            msg.includes("rate") ||
+            msg.includes("fee")
+        ) {
+            return `
+                <b>Moving Charges</b><br><br>
+                The estimate generally depends on:<br>
+                • Quantity and type of goods<br>
+                • Pickup and delivery distance<br>
+                • Packing requirements<br>
+                • Floor level and lift availability<br>
+                • Additional services requested<br><br>
+                Share your moving details for a more accurate estimate.
+            `;
+        }
+
+        // INSURANCE
+
+        if (
+            msg.includes("insurance") ||
+            msg.includes("damage") ||
+            msg.includes("claim") ||
+            msg.includes("protection")
+        ) {
+            return `
+                <b>Transit Insurance</b><br><br>
+                Insurance options and coverage can depend on
+                the type of shipment and booking.<br><br>
+                Please contact our team to confirm the available
+                coverage, terms and documentation.
+            `;
+        }
+
+        // VEHICLES
+
+        if (
+            msg.includes("car") ||
+            msg.includes("bike") ||
+            msg.includes("vehicle") ||
+            msg.includes("scooter") ||
+            msg.includes("carrier")
+        ) {
+            return `
+                <b>Vehicle Transportation</b><br><br>
+                We can assist with enquiries for car and bike
+                transportation.<br><br>
+                Please share your vehicle model, pickup city
+                and destination city so our team can confirm
+                route availability and requirements.
+            `;
+        }
+
+        // RESTRICTED ITEMS
+
+        if (
+            msg.includes("allow") ||
+            msg.includes("restrict") ||
+            msg.includes("forbidden") ||
+            msg.includes("prohibit") ||
+            msg.includes("item")
+        ) {
+            return `
+                <b>Restricted Items</b><br><br>
+                Hazardous, inflammable, explosive and illegal
+                materials cannot be accepted for transportation.<br><br>
+                Please carry valuables such as cash, jewellery,
+                personal documents and essential medicines yourself.
+                Contact our team if you are unsure about a particular item.
+            `;
+        }
+
+        // HOUSEHOLD AND OFFICE
+
+        if (
+            msg.includes("household") ||
+            msg.includes("office") ||
+            msg.includes("furniture") ||
+            msg.includes("dismantle") ||
+            msg.includes("assemble")
+        ) {
+            return `
+                <b>Household & Office Relocation</b><br><br>
+                We can assist with enquiries for household goods,
+                furniture, office equipment and packing requirements.<br><br>
+                Share your pickup location, destination and moving
+                requirements to get started.
+            `;
+        }
+
+        // STORAGE
+
+        if (
+            msg.includes("storage") ||
+            msg.includes("warehouse") ||
+            msg.includes("store") ||
+            msg.includes("hold")
+        ) {
+            return `
+                <b>Storage & Warehousing</b><br><br>
+                Please contact our team with your storage duration,
+                approximate quantity of goods and location.<br><br>
+                Available facilities, terms and pricing can be
+                confirmed based on your requirements.
+            `;
+        }
+
+        // GREETINGS
+
+        if (/^(hi|hello|hey|good morning|good afternoon|good evening)\b/.test(msg)) {
+            return `
+                Hello! Welcome to <b>Shree Mahakaal Packers & Movers.</b><br><br>
+                How can I help you today? You can ask me about
+                shifting services, moving charges or vehicle transportation.
+            `;
+        }
+
+        // THANK YOU
+
+        if (
+            msg.includes("thank") ||
+            msg.includes("thanks") ||
+            msg.includes("bye")
+        ) {
+            return `
+                You're welcome! Thank you for contacting
+                <b>Shree Mahakaal Packers & Movers.</b><br><br>
+                Have a smooth and safe move!
+            `;
+        }
+
+        // DEFAULT RESPONSE
+
+        return `
+            I'd be happy to help you with your moving enquiry.<br><br>
+            You can ask me about:<br>
+            • Household Shifting<br>
+            • Office Relocation<br>
+            • Vehicle Transportation<br>
+            • Moving Charges & Quotes<br>
+            • Transit Insurance<br>
+            • Storage & Warehousing<br><br>
+            Please select a quick question above or tell me
+            what service you need.
+        `;
+    }
+
+
+    // EVENT LISTENERS
+
+    sendBtn.addEventListener("click", () => handleInput());
+
+    userInput.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") {
+            handleInput();
+        }
+    });
+
+});
+</script>
+
+</body>
+</html>

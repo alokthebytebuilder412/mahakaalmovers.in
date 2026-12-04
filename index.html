@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shree Mahakaal Packers & Movers - Household shifting, office relocation and vehicle transportation services.">
+    <title>Shree Mahakaal Packers &amp; Movers | Relocation Services</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                <img src="images/logo.jpg"
+                     alt="Shree Mahakaal Packers and Movers Logo"
+                     onerror="this.style.display='none'">
+
+                <div class="brand-text">
+                    <span>SHREE MAHAKAAL</span>
+                    <small>PACKERS &amp; MOVERS</small>
+                </div>
+            </a>
+
+            <button type="button"
+                    class="mobile-menu-btn"
+                    id="mobileMenuBtn"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <!-- SERVICES DROPDOWN -->
+                <div class="nav-dropdown">
+                    <button type="button"
+                            class="nav-link dropdown-toggle"
+                            id="servicesToggle"
+                            aria-expanded="false">
+                        Services
+                        <i data-lucide="chevron-down"></i>
+                    </button>
+
+                    <div class="dropdown-menu" id="servicesDropdown">
+
+                        <a href="household-shifting.html">
+                            <i data-lucide="house"></i>
+                            <span>Household Shifting</span>
+                        </a>
+
+                        <a href="office_service.html">
+                            <i data-lucide="building-2"></i>
+                            <span>Office Relocation</span>
+                        </a>
+
+                        <a href="vehicle_service.html">
+                            <i data-lucide="car-front"></i>
+                            <span>Vehicle Transportation</span>
+                        </a>
+
+                        <a href="storage_service.html">
+                            <i data-lucide="warehouse"></i>
+                            <span>Warehouse &amp; Storage</span>
+                        </a>
+
+                    </div>
+
+                </div>
+<a href="#reviews" class="nav-link">Reviews</a>
+<a href="#why-us" class="nav-link">Why Us</a>
+<a href="#contact" class="nav-link">Contact</a>
+
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SLIDER SECTION -->
+        <section class="hero relative overflow-hidden bg-[#0b1f3a] text-white">
+            <div class="slider-container relative min-h-[500px] w-full">
+
+                <!-- SLIDE 1: Household Relocation -->
+                <div class="slide active absolute inset-0 flex items-center opacity-100 transition-opacity duration-700 ease-in-out"
+                     style="background-image: linear-gradient(90deg, rgba(11,31,58,0.92) 0%, rgba(11,31,58,0.72) 55%, rgba(11,31,58,0.25) 100%), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85'); background-size: cover; background-position: center;">
+                    <div class="max-w-7xl mx-auto w-full px-6 py-16">
+                        <div class="max-w-xl text-white">
+                            <span class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-orange-300 mb-5">
+                                <i data-lucide="house" class="w-3.5 h-3.5"></i>
+                                HOUSEHOLD SHIFTING
+                            </span>
+                            <h1 class="text-4xl sm:text-5xl font-extrabold leading-[1.1] tracking-tight">
+                                A fresh start.<br>
+                                <span class="text-orange-400">Handled with care.</span>
+                            </h1>
+                            <p class="mt-4 text-slate-200 text-base leading-7 max-w-lg">
+                                Safe packing, systematic handling, and door-to-door home relocation.
+                            </p>
+                            <div class="mt-7">
+                                <a href="household-shifting.html"
+                                   class="btn-primary inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold text-sm">
+                                    Household Shifting <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2: Office Relocation -->
+                <div class="slide absolute inset-0 flex items-center opacity-0 transition-opacity duration-700 ease-in-out pointer-events-none"
+                     style="background-image: linear-gradient(90deg, rgba(11,31,58,0.92) 0%, rgba(11,31,58,0.72) 55%, rgba(11,31,58,0.25) 100%), url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2000&q=85'); background-size: cover; background-position: center;">
+                    <div class="max-w-7xl mx-auto w-full px-6 py-16">
+                        <div class="max-w-xl text-white">
+                            <span class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-orange-300 mb-5">
+                                <i data-lucide="building-2" class="w-3.5 h-3.5"></i>
+                                OFFICE RELOCATION
+                            </span>
+                            <h2 class="text-4xl sm:text-5xl font-extrabold leading-[1.1] tracking-tight">
+                                Move your office.<br>
+                                <span class="text-orange-400">Keep business moving.</span>
+                            </h2>
+                            <p class="mt-4 text-slate-200 text-base leading-7 max-w-lg">
+                                Structured shifting for furniture, IT setups, and commercial spaces.
+                            </p>
+                            <div class="mt-7">
+                                <a href="office_service.html"
+                                   class="btn-primary inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold text-sm">
+                                    Office Relocation <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 3: Vehicle Transportation -->
+                <div class="slide absolute inset-0 flex items-center opacity-0 transition-opacity duration-700 ease-in-out pointer-events-none"
+                     style="background-image: linear-gradient(90deg, rgba(11,31,58,0.92) 0%, rgba(11,31,58,0.72) 55%, rgba(11,31,58,0.25) 100%), url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=85'); background-size: cover; background-position: center;">
+                    <div class="max-w-7xl mx-auto w-full px-6 py-16">
+                        <div class="max-w-xl text-white">
+                            <span class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-orange-300 mb-5">
+                                <i data-lucide="car-front" class="w-3.5 h-3.5"></i>
+                                VEHICLE TRANSPORTATION
+                            </span>
+                            <h2 class="text-4xl sm:text-5xl font-extrabold leading-[1.1] tracking-tight">
+                                Your vehicle.<br>
+                                <span class="text-orange-400">Our moving care.</span>
+                            </h2>
+                            <p class="mt-4 text-slate-200 text-base leading-7 max-w-lg">
+                                Planned car and bike transport coordinated around your route.
+                            </p>
+                            <div class="mt-7">
+                                <a href="vehicle_service.html"
+                                   class="btn-primary inline-flex items-center gap-2 rounded-lg px-5 py-3 font-bold text-sm">
+                                    Vehicle Transport <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDER CONTROLS -->
+                <button type="button"
+                        class="prev-slide absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-[#0b1f3a]/70 hover:bg-[#0b1f3a] text-white flex items-center justify-center transition"
+                        aria-label="Previous Slide">
+                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <button type="button"
+                        class="next-slide absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-[#0b1f3a]/70 hover:bg-[#0b1f3a] text-white flex items-center justify-center transition"
+                        aria-label="Next Slide">
+                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- HERO + QUICK ESTIMATOR -->
+        <section id="home" class="hero-section">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <span class="hero-tag">
+                        <i data-lucide="shield-check"></i>
+                        SAFE · RELIABLE · PROFESSIONAL
+                    </span>
+
+                    <h2>
+                        Moving Made Simple.
+                        <span>Moving Made Safe.</span>
+                    </h2>
+
+                    <p>
+                        Clear, organized relocation support for homes, offices, and vehicles.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="#quoteModal"
+                           class="primary-btn"
+                           onclick="openQuoteModal(); return false;">
+                            Get a Free Quote
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+
+                        <a href="#services" class="secondary-btn">
+                            Explore Services
+                        </a>
+
+                    </div>
+
+                    <div class="hero-features">
+                        <span><i data-lucide="package-check"></i> Careful Packing</span>
+                        <span><i data-lucide="truck"></i> Relocation Support</span>
+                        <span><i data-lucide="headset"></i> Customer Assistance</span>
+                    </div>
+
+                </div>
+
+
+                <!-- PRICE ESTIMATOR -->
+                <div class="estimator-card">
+
+                    <div class="estimator-heading">
+
+                        <div class="estimator-icon">
+                            <i data-lucide="calculator"></i>
+                        </div>
+
+                        <div>
+                            <h2>Quick Moving Estimate</h2>
+                            <p>Enter your route and move details.</p>
+                        </div>
+
+                    </div>
+
+                    <form onsubmit="event.preventDefault(); calculateEstimate();">
+
+                        <label for="fromCity">Moving From</label>
+
+                        <input type="text"
+                               id="fromCity"
+                               placeholder="Enter pickup city"
+                               required>
+
+                        <label for="toCity">Moving To</label>
+
+                        <input type="text"
+                               id="toCity"
+                               placeholder="Enter destination city"
+                               required>
+
+                        <div class="form-grid">
+
+                            <div>
+                                <label for="moveType">Service Type</label>
+
+                                <select id="moveType">
+                                    <option>Household Shifting</option>
+                                    <option>Office Relocation</option>
+                                    <option>Vehicle Transport</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="houseSize">House Size</label>
+
+                                <select id="houseSize">
+                                    <option value="1bhk">1 BHK</option>
+                                    <option value="2bhk" selected>2 BHK</option>
+                                    <option value="3bhk">3 BHK / Villa</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <button type="submit" class="estimate-btn">
+                            Calculate Estimate
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+
+                    </form>
+
+                    <div id="calcResult" class="estimate-result hidden">
+
+                        <span>Estimated Cost</span>
+
+                        <p>
+                            <span id="calcFrom"></span> to
+                            <span id="calcTo"></span>
+                        </p>
+
+                        <strong id="calcRange"></strong>
+
+                        <small>
+                            Final pricing depends on actual inventory and route details.
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SERVICES -->
+        <section id="services" class="section services-section">
+
+            <div class="section-heading">
+
+                <span class="section-eyebrow">WHAT WE DO</span>
+
+                <h2>Our Relocation Services</h2>
+
+                <p>
+                    Focused moving services for homes, workplaces, vehicles, and storage.
+                </p>
+
+            </div>
+
+            <div class="services-grid">
+
+                <!-- HOUSEHOLD SHIFTING -->
+                <a href="household-shifting.html" class="service-card">
+
+                    <div class="service-image household-image"></div>
+
+                    <div class="service-content">
+
+                        <div class="service-icon">
+                            <i data-lucide="house"></i>
+                        </div>
+
+                        <h3>Household Shifting</h3>
+
+                        <p>
+                            Packing, loading, transport, and unloading for home moves.
+                        </p>
+
+                        <span class="service-link">
+                            Explore Service
+                            <i data-lucide="arrow-right"></i>
+                        </span>
+
+                    </div>
+                </a>
+
+
+                <!-- OFFICE RELOCATION -->
+                <a href="office_service.html" class="service-card">
+
+                    <div class="service-image office-image"></div>
+
+                    <div class="service-content">
+
+                        <div class="service-icon">
+                            <i data-lucide="building-2"></i>
+                        </div>
+
+                        <h3>Office Relocation</h3>
+
+                        <p>
+                            Coordinated shifting for workstations, furniture, and office gear.
+                        </p>
+
+                        <span class="service-link">
+                            Explore Service
+                            <i data-lucide="arrow-right"></i>
+                        </span>
+
+                    </div>
+                </a>
+
+
+                <!-- VEHICLE TRANSPORTATION -->
+                <a href="vehicle_service.html" class="service-card">
+
+                    <div class="service-image vehicle-image"></div>
+
+                    <div class="service-content">
+
+                        <div class="service-icon">
+                            <i data-lucide="car-front"></i>
+                        </div>
+
+                        <h3>Vehicle Transportation</h3>
+
+                        <p>
+                            Car and two-wheeler relocation based on route availability.
+                        </p>
+
+                        <span class="service-link">
+                            Explore Service
+                            <i data-lucide="arrow-right"></i>
+                        </span>
+
+                    </div>
+                </a>
+
+
+                <!-- WAREHOUSE AND STORAGE -->
+                <a href="storage_service.html" class="service-card">
+
+                    <div class="service-image storage-image"></div>
+
+                    <div class="service-content">
+
+                        <div class="service-icon">
+                            <i data-lucide="warehouse"></i>
+                        </div>
+
+                        <h3>Warehouse &amp; Storage</h3>
+
+                        <p>
+                            Flexible storage options for household and business items.
+                        </p>
+
+                        <span class="service-link">
+                            Explore Service
+                            <i data-lucide="arrow-right"></i>
+                        </span>
+
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+
+<!-- ABOUT SHREE MAHAKAAL -->
+<section id="about" class="about-section">
+    <div class="about-container">
+
+        <div class="about-content">
+            <span class="section-eyebrow">ABOUT OUR COMPANY</span>
+
+            <h2>
+                Moving Forward with Care,
+                <span>Commitment & Reliability.</span>
+            </h2>
+
+            <p>
+                Shree Mahakaal Packers &amp; Movers is a growing,
+                bootstrapped relocation company focused on providing
+                dependable and affordable moving solutions.
+            </p>
+
+            <p>
+                We operate with a flexible fleet of vehicles in
+                different sizes to handle household shifting, office
+                relocation and vehicle transportation requirements.
+                Our experienced professionals work with care,
+                coordination and attention to customer needs.
+            </p>
+
+            <p>
+                Our current operations are exclusively focused on
+                the <strong>Delhi NCR region</strong>. We aim to
+                deliver reliable local relocation services while
+                building long-term relationships with our customers.
+            </p>
+
+            <div class="about-points">
+                <div>
+                    <i data-lucide="truck"></i>
+                    <span>Multiple Vehicle Sizes</span>
+                </div>
+
+                <div>
+                    <i data-lucide="users"></i>
+                    <span>Experienced Professionals</span>
+                </div>
+
+                <div>
+                    <i data-lucide="map-pin"></i>
+                    <span>Delhi NCR Operations Only</span>
+                </div>
+            </div>
+
+            <a href="#contact" class="about-btn">
+                Talk to Our Team
+                <i data-lucide="arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="about-highlight">
+            <div class="about-highlight-icon">
+                <i data-lucide="map-pinned"></i>
+            </div>
+
+            <span>OUR CURRENT SERVICE AREA</span>
+            <h3>Delhi NCR</h3>
+
+            <p>
+                Focused local moving and relocation services
+                across the Delhi NCR region.
+            </p>
+
+            <div class="about-location">
+                <i data-lucide="check-circle"></i>
+                Delhi NCR focused operations
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+        <!-- WHY CHOOSE US -->
+        <section id="why-us" class="section why-section">
+
+            <div class="section-heading">
+
+                <span class="section-eyebrow">WHY SHREE MAHAKAAL</span>
+
+                <h2>A Better Way to Move</h2>
+
+                <p>
+                    Organized planning, careful handling, and clear communication.
+                </p>
+
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-card">
+                    <i data-lucide="package-check"></i>
+                    <h3>Careful Packing</h3>
+                    <p>Thoughtful packing suited to your belongings.</p>
+                </div>
+
+                <div class="why-card">
+                    <i data-lucide="users"></i>
+                    <h3>Dedicated Support</h3>
+                    <p>Direct assistance through each step of the move.</p>
+                </div>
+
+                <div class="why-card">
+                    <i data-lucide="clipboard-check"></i>
+                    <h3>Planned Moving</h3>
+                    <p>Clear coordination from pickup to delivery.</p>
+                </div>
+
+                <div class="why-card">
+                    <i data-lucide="indian-rupee"></i>
+                    <h3>Clear Estimates</h3>
+                    <p>Transparent estimates matched to your requirements.</p>
+                </div>
+
+            </div>
+        </section>
+
+<!-- CUSTOMER REVIEWS & STATISTICS -->
+<section id="reviews" class="reviews-section">
+
+    <div class="reviews-heading">
+        <span class="section-eyebrow">OUR CUSTOMER TRUST</span>
+
+        <h2>Every Move Matters to Us.</h2>
+
+        <p>
+            Our focus is on customer satisfaction, careful handling
+            and dependable relocation services.
+        </p>
+    </div>
+
+    <div class="reviews-stats">
+
+        <div class="review-stat-card">
+            <div class="review-stat-icon">
+                <i data-lucide="users"></i>
+            </div>
+            <h3>1,200+</h3>
+            <p>Total Customers Served</p>
+        </div>
+
+        <div class="review-stat-card">
+            <div class="review-stat-icon">
+                <i data-lucide="heart-handshake"></i>
+            </div>
+            <h3>1,150+</h3>
+            <p>Satisfied Customers</p>
+        </div>
+
+        <div class="review-stat-card">
+            <div class="review-stat-icon">
+                <i data-lucide="truck"></i>
+            </div>
+            <h3>1,500+</h3>
+            <p>Shifting Jobs Completed</p>
+        </div>
+
+    </div>
+
+    
+</section>
+
+
+
+        <!-- CONTACT CTA -->
+        <section class="contact-banner">
+
+            <div>
+                <span>READY FOR YOUR NEXT MOVE?</span>
+                <h2>Let's Make Your Move Easier.</h2>
+                <p>Share your pickup, destination, and moving date.</p>
+            </div>
+
+            <a href="#quoteModal"
+               class="banner-btn"
+               onclick="openQuoteModal(); return false;">
+                Request a Free Quote
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer id="contact" class="site-footer">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand footer-logo">
+                    <img src="images/logo.jpg"
+                         alt="Shree Mahakaal Logo"
+                         onerror="this.style.display='none'">
+                    <div class="brand-text">
+                        <span>SHREE MAHAKAAL</span>
+                        <small>PACKERS &amp; MOVERS</small>
+                    </div>
+                </a>
+
+                <p>
+                    Relocation and transportation solutions for
+                    households, offices and vehicles.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#services">Services</a>
+                                <a href="#contact">Contact</a>
+<a href="#about">About Us</a>
+<a href="#reviews">Customer Reviews</a>
+            </div>
+
+            <div>
+                <h3>Our Services</h3>
+                <a href="household-shifting.html">Household Shifting</a>
+                <a href="office_service.html">Office Relocation</a>
+                <a href="vehicle_service.html">Vehicle Transportation</a>
+                <a href="storage_service.html">Warehouse &amp; Storage</a>
+            </div>
+
+            <div>
+                <h3>Contact Information</h3>
+                <p><i data-lucide="map-pin"></i> Greater Noida, Uttar Pradesh</p>
+                <p><i data-lucide="phone"></i> +91 98765 43210</p>
+                <p>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alok235212@gmail.com"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2">
+                        <i data-lucide="mail"></i> alok235212@gmail.com
+                    </a>
+                </p>
+                <p>
+                    <a href="https://wa.me/916394280145?text=Hello%20Shree%20Mahakaal%20Packers%20%26%20Movers%2C%20I%20have%20an%20enquiry."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300">
+                        <i data-lucide="message-circle"></i> Chat on WhatsApp
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Shree Mahakaal Packers &amp; Movers. All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- REQUEST A CALLBACK MODAL -->
+    <div id="quoteModal"
+         class="fixed inset-0 z-50 hidden items-center justify-center bg-[#0b1f3a]/65 backdrop-blur-sm p-4"
+         onclick="if (event.target === this) closeQuoteModal();">
+
+        <div class="bg-white rounded-2xl w-full max-w-md p-6 md:p-7 shadow-2xl relative max-h-[90vh] overflow-y-auto border border-slate-100">
+
+            <button type="button"
+                    onclick="closeQuoteModal()"
+                    class="absolute top-4 right-4 text-slate-400 hover:text-slate-800 transition"
+                    aria-label="Close form">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="mb-5 pr-6">
+                <span class="text-orange-500 font-bold text-xs uppercase tracking-wider">
+                    Get in touch
+                </span>
+                <h2 class="text-xl font-extrabold text-[#0b1f3a] mt-1">
+                    Request a callback
+                </h2>
+                <p class="text-slate-500 text-xs mt-1">
+                    Share your moving details to start your enquiry.
+                </p>
+            </div>
+
+            <form id="callbackForm"
+                  onsubmit="submitQuoteEnquiry(event)"
+                  class="space-y-3.5">
+
+                <div>
+                    <label for="customerName"
+                           class="block text-xs font-bold text-slate-700 mb-1">
+                        Your name
+                    </label>
+                    <input type="text"
+                           id="customerName"
+                           name="customerName"
+                           placeholder="Enter your full name"
+                           autocomplete="name"
+                           required
+                           class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-lg focus:outline-none focus:border-orange-500">
+                </div>
+
+                <div>
+                    <label for="customerMobile"
+                           class="block text-xs font-bold text-slate-700 mb-1">
+                        Mobile number
+                    </label>
+                    <input type="tel"
+                           id="customerMobile"
+                           name="customerMobile"
+                           placeholder="10-digit mobile number"
+                           autocomplete="tel"
+                           inputmode="numeric"
+                           pattern="[0-9]{10}"
+                           maxlength="10"
+                           required
+                           class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-lg focus:outline-none focus:border-orange-500">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="movingFrom"
+                               class="block text-xs font-bold text-slate-700 mb-1">
+                            Moving from
+                        </label>
+                        <input type="text"
+                               id="movingFrom"
+                               name="movingFrom"
+                               placeholder="Pickup city"
+                               required
+                               class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-lg focus:outline-none focus:border-orange-500">
+                    </div>
+
+                    <div>
+                        <label for="movingTo"
+                               class="block text-xs font-bold text-slate-700 mb-1">
+                            Moving to
+                        </label>
+                        <input type="text"
+                               id="movingTo"
+                               name="movingTo"
+                               placeholder="Destination city"
+                               required
+                               class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-lg focus:outline-none focus:border-orange-500">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="moveDate"
+                               class="block text-xs font-bold text-slate-700 mb-1">
+                            Preferred move date
+                        </label>
+                        <input type="date"
+                               id="moveDate"
+                               name="moveDate"
+                               required
+                               class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-lg focus:outline-none focus:border-orange-500">
+                    </div>
+
+                    <div>
+                        <label for="homeSize"
+                               class="block text-xs font-bold text-slate-700 mb-1">
+                            Home size
+                        </label>
+                        <select id="homeSize"
+                                name="homeSize"
+                                required
+                                class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-lg bg-white focus:outline-none focus:border-orange-500">
+                            <option value="" disabled selected>Select size</option>
+                            <option value="1 BHK">1 BHK</option>
+                            <option value="2 BHK">2 BHK</option>
+                            <option value="3 BHK">3 BHK</option>
+                            <option value="Villa / Independent house">Villa / Independent house</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit"
+                        class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-4 rounded-lg text-sm transition duration-200 flex items-center justify-center gap-2 mt-2">
+                    Send enquiry
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+
+                <p class="text-[11px] text-slate-400 text-center">
+                    Opens Gmail compose with your enquiry details pre-filled.
+                </p>
+
+            </form>
+
+        </div>
+    </div>
+
+
+    <!-- CHATBOT -->
+    <div class="aura-widget-container" id="chatbot-trigger">
+
+        <div class="aura-bubble" id="aura-bubble">
+
+            <span class="aura-close" id="close-bubble">×</span>
+
+            Hello! How can I help you with your move?
+
+        </div>
+
+        <div class="aura-avatar">
+            <img src="images/bot.png" alt="Shree Mahakaal Assistant">
+        </div>
+
+    </div>
+
+
+    <!-- EXTERNAL JAVASCRIPT -->
+    <script src="script.js"></script>
+
+
+    <!-- WEBSITE INTERACTIONS -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            lucide.createIcons();
+
+            // HERO SLIDER
+            const slides = document.querySelectorAll(".slider-container .slide");
+            const prevBtn = document.querySelector(".prev-slide");
+            const nextBtn = document.querySelector(".next-slide");
+
+            if (slides.length > 0) {
+                let currentSlide = 0;
+                let autoSlideInterval;
+
+                function showSlide(index) {
+                    slides.forEach((slide, idx) => {
+                        if (idx === index) {
+                            slide.classList.add("active", "opacity-100");
+                            slide.classList.remove("opacity-0", "pointer-events-none");
+                        } else {
+                            slide.classList.remove("active", "opacity-100");
+                            slide.classList.add("opacity-0", "pointer-events-none");
+                        }
+                    });
+                }
+
+                function nextSlide() {
+                    currentSlide = (currentSlide + 1) % slides.length;
+                    showSlide(currentSlide);
+                }
+
+                function prevSlide() {
+                    currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+                    showSlide(currentSlide);
+                }
+
+                if (nextBtn) {
+                    nextBtn.addEventListener("click", () => {
+                        nextSlide();
+                        resetTimer();
+                    });
+                }
+
+                if (prevBtn) {
+                    prevBtn.addEventListener("click", () => {
+                        prevSlide();
+                        resetTimer();
+                    });
+                }
+
+                function startTimer() {
+                    autoSlideInterval = setInterval(nextSlide, 5000);
+                }
+
+                function resetTimer() {
+                    clearInterval(autoSlideInterval);
+                    startTimer();
+                }
+
+                startTimer();
+            }
+
+            // NAVIGATION & DROPDOWN
+            const menuBtn = document.getElementById("mobileMenuBtn");
+            const navMenu = document.getElementById("navMenu");
+            const servicesToggle = document.getElementById("servicesToggle");
+            const servicesDropdown = document.getElementById("servicesDropdown");
+
+            if (menuBtn && navMenu) {
+                menuBtn.addEventListener("click", () => {
+                    const isOpen = navMenu.classList.toggle("active");
+                    menuBtn.setAttribute("aria-expanded", isOpen);
+                    menuBtn.innerHTML = isOpen
+                        ? '<i data-lucide="x"></i>'
+                        : '<i data-lucide="menu"></i>';
+                    lucide.createIcons();
+                });
+            }
+
+            if (servicesToggle && servicesDropdown) {
+                servicesToggle.addEventListener("click", (event) => {
+                    event.stopPropagation();
+                    const isOpen = servicesDropdown.classList.toggle("show");
+                    servicesToggle.setAttribute("aria-expanded", isOpen);
+                });
+
+                document.addEventListener("click", (event) => {
+                    if (!event.target.closest(".nav-dropdown")) {
+                        servicesDropdown.classList.remove("show");
+                        servicesToggle.setAttribute("aria-expanded", "false");
+                    }
+                });
+            }
+
+            document.querySelectorAll(".nav-menu a").forEach(link => {
+                link.addEventListener("click", () => {
+                    navMenu.classList.remove("active");
+                    menuBtn.setAttribute("aria-expanded", "false");
+                });
+            });
+
+            // CHATBOT
+            const chatbot = document.getElementById("chatbot-trigger");
+            const closeBubble = document.getElementById("close-bubble");
+            const bubble = document.getElementById("aura-bubble");
+
+            if (chatbot) {
+                chatbot.addEventListener("click", (event) => {
+                    if (event.target === closeBubble) return;
+
+                    const botWindow = window.open(
+                        "bot.html",
+                        "MahakaalAssistant",
+                        "width=420,height=650,scrollbars=no"
+                    );
+
+                    if (botWindow) botWindow.focus();
+                });
+            }
+
+            if (closeBubble && bubble) {
+                closeBubble.addEventListener("click", (event) => {
+                    event.stopPropagation();
+                    bubble.style.display = "none";
+                });
+            }
+
+        });
+    </script>
+
+</body>
+</html>
