@@ -62,7 +62,7 @@ This project demonstrates how a simple yet thoughtfully developed website can he
 
 B.Tech Computer Science Graduate | Software Engineering Trainee | Web Developer
 
-**GitHub:** https://github.com/alokthebytebuilder412/mahakaalmovers.in
+**GitHub:** https://github.com/alokthebytebuilder412
 
 ---
 
